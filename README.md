@@ -1,3 +1,3 @@
-#Neovim Config
+# Neovim Configuration
 
-My personal Neovim config files
+My personal Neovim configuration
