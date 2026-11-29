@@ -15,8 +15,6 @@ map("n", "L", "$", { desc = "Jump To Line End" })
 map("n", "n", "nzz", { desc = "Next Search Centered" })
 map("n", "N", "Nzz", { desc = "Previous Search Centered" })
 
--- Toggle floating terminal
-map({ "n", "t" }, "<C-.>", "<cmd>FloatermToggle<CR>", { desc = "Toggle Terminal" })
 
 -- Exit terminal mode and return to normal mode
 map("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit Terminal Mode" })

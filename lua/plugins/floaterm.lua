@@ -12,6 +12,7 @@ return {
   config = function()
     local map = require("utils.mapping").set
 
-    map({"n", "t"}, "<C-.>", "<cmd>FloatermToggle<cr>", { desc = "Toggle Terminal" })
+    -- Toggle floating terminal
+    map({ "n", "t" }, "<C-.>", "<cmd>FloatermToggle<cr>", { desc = "Toggle Terminal" })
   end
 }
