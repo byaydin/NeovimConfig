@@ -4,6 +4,9 @@ require("core")
 -- Plugin Manager
 require("config.lazy")
 
+-- Diagnostics
+require("config.diagnostics")
+
 -- Colorscheme
 vim.schedule(function()
   -- vim.cmd("colorscheme onedark")
