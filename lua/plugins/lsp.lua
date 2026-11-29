@@ -12,26 +12,37 @@ return {
       local capabilities = require("blink.cmp").get_lsp_capabilities()
 
       local servers = {
-        "ts_ls",
-        "html",
-        "cssls",
-        "tailwindcss",
-        "jsonls",
-        "eslint",
-        "emmet_language_server",
-        "lua_ls",
+        -- Web Development
+        "ts_ls",                 -- JavaScript / TypeScript
+        "html",                  -- HTML
+        "cssls",                 -- CSS
+        "tailwindcss",           -- Tailwind CSS
+        "eslint",                -- JavaScript / TypeScript linting
+        "emmet_language_server", -- HTML / CSS abbreviations
 
-        "clangd",
-        "pyright",
-        "gopls",
-        "rust_analyzer",
-        "intelephense",
-        "bashls",
-        "dockerls",
-        "sqlls",
-        "yamlls",
-        "marksman",
-        "taplo",
+        -- Data & Configuration
+        "jsonls", -- JSON / JSONC
+        "yamlls", -- YAML
+        "taplo",  -- TOML
+
+        -- Programming Languages
+        "lua_ls",       -- Lua
+        "clangd",       -- C / C++
+        "pyright",      -- Python
+        "gopls",        -- Go
+        "intelephense", -- PHP
+
+        -- Shell
+        "bashls", -- Bash
+
+        -- Database
+        "sqlls", -- SQL
+
+        -- DevOps & Infrastructure
+        "dockerls", -- Docker
+
+        -- Documentation
+        "marksman", -- Markdown
       }
 
       for _, server in ipairs(servers) do
